@@ -5,6 +5,7 @@ RoutineFlow — Modern Project Management Platform
 TaskFlow is a frontend project management platform designed to help teams organize tasks, track progress, and manage workflows efficiently. The project focuses on delivering a smooth, intuitive UI with a modern aesthetic — inspired by tools like Linear and Notion.
 ---
 ✨ Features
+
 📋 Task Board — Kanban-style board for organizing tasks by status
 🏷️ Priority Labels — Categorize tasks by urgency and type
 🔍 Search & Filter — Quickly find tasks across projects
@@ -12,6 +13,7 @@ TaskFlow is a frontend project management platform designed to help teams organi
 🎨 Clean UI — Minimalist design with smooth interactions
 ---
 🛠️ Tech Stack
+
 Technology	Purpose
 React 18	UI component library
 TypeScript	Type safety and better DX
@@ -19,6 +21,7 @@ Tailwind CSS	Utility-first styling
 Vite	Fast build tooling
 ---
 🚀 Getting Started
+
 Prerequisites
 Node.js >= 18
 npm or yarn
@@ -53,12 +56,14 @@ taskflow/
 ```
 ---
 🎯 What I Learned
+
 Structuring a medium-scale React app with TypeScript
 Building reusable component systems with Tailwind CSS
 Managing UI state across a multi-view application
 Responsive layout techniques for complex dashboards
 ---
 🔮 Future Improvements
+
 [ ] Add drag-and-drop support for the Kanban board
 [ ] Integrate with a backend API (Supabase / Firebase)
 [ ] Add user authentication and team workspaces
@@ -66,8 +71,10 @@ Responsive layout techniques for complex dashboards
 [ ] Task due date reminders and notifications
 ---
 📄 License
+
 This project is open source and available under the MIT License.
 ---
 👤 Author
+
 Ahmed — Frontend Developer
 Portfolio: jackswirl-3d-folio.lovable.app
